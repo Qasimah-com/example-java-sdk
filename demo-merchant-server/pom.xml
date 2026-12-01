@@ -21,7 +21,7 @@
   <dependencies>
     <dependency>
       <groupId>com.qasimha</groupId>
-      <artifactId>qasimha-sdk</artifactId>
+      <artifactId>sdk</artifactId>
       <version>${qasimha.sdk.version}</version>
     </dependency>
   </dependencies>
